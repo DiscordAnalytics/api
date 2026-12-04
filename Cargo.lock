@@ -806,9 +806,9 @@ dependencies = [
 
 [[package]]
 name = "charts-rs"
-version = "2.4.1"
+version = "2.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "23bfc207ef129c30e711bb166f96c0b08bb51283a92fa64bc34b513e3b0e9eda"
+checksum = "724490213c4413d938e2166155ac4643fb2add0d067f64fe149b6b49fd0c16f3"
 dependencies = [
  "arc-swap",
  "image",
@@ -4268,7 +4268,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.3.4",
+ "getrandom 0.4.3",
  "once_cell",
  "rustix",
  "windows-sys 0.52.0",

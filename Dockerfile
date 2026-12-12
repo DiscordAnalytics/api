@@ -1,5 +1,5 @@
 # ── Chef Stage ────────────
-FROM rust:1-alpine@sha256:44819b27be4c97b0e4d7203bd2e02c4820f97700211b6a37fb4c246a2de59383 AS chef
+FROM rust:1-alpine@sha256:32a83df904469aab3f407865ed2339ca88d1b86933d5f467c53c0624d9a965d8 AS chef
 
 RUN apk add --no-cache \
     pkgconfig \

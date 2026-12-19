@@ -42,7 +42,7 @@ ARG BUILD_ARGS="--features=full"
 RUN cargo build --release ${BUILD_ARGS} --bin discord-analytics-api
 
 # ── Runtime Stage ─────────
-FROM alpine:3@sha256:3f4d6b32e26703c6082839234f43769d5046b3ac7c910033911d1e71d8cd630a AS runtime
+FROM alpine:3@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS runtime
 
 LABEL maintainer="Discord Analytics"
 LABEL org.opencontainers.image.title="Discord Analytics API"
